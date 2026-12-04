@@ -12,6 +12,7 @@ import androidx.compose.runtime.Composable
 @Composable
 fun EditSiswaScreen(
     navigateBack: () -> Unit,
+    onNavigateUp: () -> Unit,
 
 ) {
 
