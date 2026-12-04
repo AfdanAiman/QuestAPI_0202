@@ -8,7 +8,10 @@ import androidx.compose.runtime.setValue
 import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-
+import com.example.praktikum10.modeldata.DetailSiswa
+import com.example.praktikum10.modeldata.UIStateSiswa
+import com.example.praktikum10.modeldata.toDataSiswa
+import com.example.praktikum10.modeldata.toUiStateSiswa
 import com.example.praktikum10.repositori.RepositoryDataSiswa
 import com.example.praktikum10.uicontroller.route.DestinasiDetail
 import kotlinx.coroutines.launch
@@ -42,4 +45,12 @@ class EditViewModel(
         }
     }
 
+    suspend fun editSatuSiswa() {
+        if (validasiInput(uiStateSiswa.detailSiswa)) {
+            val call: Response<Void> =
+                repositoryDataSiswa.editSatuSiswa(idSiswa, uiStateSiswa.detailSiswa.toDataSiswa())
+
+
+        }
+    }
 }
