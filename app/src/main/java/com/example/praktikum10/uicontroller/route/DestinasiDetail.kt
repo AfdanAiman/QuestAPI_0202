@@ -3,8 +3,8 @@ package com.example.praktikum10.uicontroller.route
 import com.example.praktikum10.R
 
 object DestinasiDetail : DestinasiNavigasi {
-    override val route = "item_detail"
-    override val titleRes = R.string.app_name
-    const val itemIdArg = "itemId"
+    override val route = "detail_siswa"
+    override val titleRes = R.string.detail_siswa
+    const val itemIdArg = "idSiswa"
     val routeWithArgs = "$route/{$itemIdArg}"
 }
