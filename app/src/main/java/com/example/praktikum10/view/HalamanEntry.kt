@@ -1,7 +1,5 @@
 package com.example.praktikum10.view
 
-
-
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -27,11 +25,11 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.praktikum10.R
+import com.example.praktikum10.modeldata.DetailSiswa
+import com.example.praktikum10.modeldata.UIStateSiswa
 import com.example.praktikum10.uicontroller.route.DestinasiEntry
-import com.example.praktikum10.viewmodel.DetailSiswa
 import com.example.praktikum10.viewmodel.EntryViewModel
 import com.example.praktikum10.viewmodel.PenyediaViewModel
-import com.example.praktikum10.viewmodel.UIStateSiswa
 import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
