@@ -53,4 +53,8 @@ class DetailViewModel(
         }
     }
 
+    @SuppressLint("SuspiciousIndentation")
+    suspend fun hapusSatuSiswa() {
+
+    }
 }
